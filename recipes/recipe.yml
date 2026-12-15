@@ -23,10 +23,35 @@ modules:
     repos:
       copr:
         - atim/starship
+        # Fedora 45 lacks amdgpu_top. Use the Fedora maintainer's COPR.
+        - kmarinos/amdgpu_top
     install:
       packages:
         - micro
         - starship
+        # Deck already supplies GCC/G++, Git, Python, pkg-config, Make, Flex and Bison.
+        - ninja-build
+        - glslang
+        - libxcb-devel
+        - libX11-devel
+        - libxshmfence-devel
+        - libXrandr-devel
+        - wayland-devel
+        - wayland-protocols-devel
+        - libdrm-devel
+        # Local builds and experiments without another image rebuild.
+        - cmake
+        - ccache
+        - patch
+        - autoconf
+        - automake
+        - libtool
+        - clang
+        - lld
+        # Deck includes MangoHud, vulkan-tools and kernel-tools.
+        - amdgpu_top
+        - perf
+        - libbpf-devel
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
