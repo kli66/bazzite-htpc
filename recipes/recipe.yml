@@ -32,6 +32,8 @@ modules:
         # Deck already supplies GCC/G++, Git, Python, pkg-config, Make, Flex and Bison.
         - ninja-build
         - glslang
+        - spirv-tools
+        - vulkan-headers
         - libxcb-devel
         - libX11-devel
         - libxshmfence-devel
@@ -48,6 +50,7 @@ modules:
         - libtool
         - clang
         - lld
+        - mingw64-gcc
         # Deck includes MangoHud, vulkan-tools and kernel-tools.
         - amdgpu_top
         - perf
