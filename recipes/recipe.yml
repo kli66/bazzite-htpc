@@ -36,6 +36,7 @@ modules:
         - glslang
         - spirv-tools
         - vulkan-headers
+        - vulkan-loader-devel
         - libxcb-devel
         - libX11-devel
         - libxshmfence-devel
