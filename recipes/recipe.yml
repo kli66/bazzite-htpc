@@ -25,6 +25,8 @@ modules:
         - atim/starship
         # Fedora 45 lacks amdgpu_top. Use the Fedora maintainer's COPR.
         - kmarinos/amdgpu_top
+        # Native Sunshine builds target Gamescope and include the KMS caps (Fedora 45).
+        - pvermeer/sunshine
     install:
       packages:
         - micro
@@ -53,6 +55,8 @@ modules:
         - mingw64-gcc
         # Deck includes MangoHud, vulkan-tools and kernel-tools.
         - amdgpu_top
+        # Native Gamescope capture with KMS caps; activate explicitly per user.
+        - sunshine
         - perf
         - libbpf-devel
     remove:
