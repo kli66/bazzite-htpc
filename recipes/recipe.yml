@@ -45,6 +45,7 @@ modules:
         - wayland-protocols-devel
         - libdrm-devel
         # Local builds and experiments without another image rebuild.
+        - python3-numpy
         - cmake
         - ccache
         - patch
