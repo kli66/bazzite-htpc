@@ -44,6 +44,28 @@ modules:
         - wayland-devel
         - wayland-protocols-devel
         - libdrm-devel
+        # PengVIn: patched Mesa/RADV and its Python build environment.
+        - expat-devel
+        - libXrender-devel
+        - libXext-devel
+        - libXau-devel
+        - libXdmcp-devel
+        - systemd-devel
+        - zlib-ng-compat-devel
+        - libzstd-devel
+        - python3-pip
+        # DLSS-G links nvxrt against the static C++ runtime.
+        - libstdc++-static
+        # DLSS model and XeFG archive extraction.
+        - 7zip
+        - unzip
+        # PengVIn native mods, including Spotify Radio.
+        - dbus-devel
+        - pipewire-devel
+        - libcurl-devel
+        - openssl-devel
+        # Provides rustup-init for per-user Rust toolchains.
+        - rustup
         # Local builds and experiments without another image rebuild.
         - python3-numpy
         - cmake
