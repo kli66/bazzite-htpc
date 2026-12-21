@@ -64,8 +64,6 @@ modules:
         - pipewire-devel
         - libcurl-devel
         - openssl-devel
-        # Provides rustup-init for per-user Rust toolchains.
-        - rustup
         # Local builds and experiments without another image rebuild.
         - python3-numpy
         - cmake
